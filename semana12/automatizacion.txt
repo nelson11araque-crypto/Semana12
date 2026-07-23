@@ -1,0 +1,10 @@
+Automatización
+
+Evento que activa la automatización:
+Cuando un ciudadano registra una nueva causa en la plataforma.
+
+Mensaje que se envía:
+"Se ha creado una nueva causa en la plataforma. Ingresa para conocer los detalles y, si estás de acuerdo, apóyala."
+
+Información que no debe enviarse por seguridad:
+No deben enviarse datos personales como números de identificación (cédulas), teléfonos, direcciones, correos electrónicos, contraseñas, comentarios privados ni cualquier otra información sensible de los usuarios.

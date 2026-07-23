@@ -1,0 +1,7 @@
+Un ciudadano se registra o inicia sesión en la plataforma.
+El ciudadano crea una nueva petición y completa la información requerida.
+La petición queda almacenada en la base de datos y se publica para que otros usuarios puedan verla.
+Otros ciudadanos ingresan a la plataforma y apoyan la petición con un clic.
+El sistema registra y actualiza automáticamente la cantidad de apoyos recibidos.
+Cuando la petición alcanza el número de apoyos establecido, el sistema genera un documento PDF con la información de la petición y las firmas o apoyos registrados.
+El documento puede descargarse o enviarse a la entidad correspondiente para su revisión.
